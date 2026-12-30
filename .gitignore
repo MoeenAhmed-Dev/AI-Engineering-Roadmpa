@@ -60,6 +60,7 @@ Thumbs.db
 *.swp
 
 # IDE
+.vscode/settings.json
 .idea/
 *.iml
 
@@ -69,7 +70,3 @@ Thumbs.db
 htmlcov/
 .mypy_cache/
 .ruff_cache/
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-.gitignore
